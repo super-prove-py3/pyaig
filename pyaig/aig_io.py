@@ -380,9 +380,9 @@ def read_aiger_file(fin):
         
         if len(tokens)==2:
             
-            if tokens[1] == '0':
+            if tokens[1] == b'0':
                 init = AIG.INIT_ZERO
-            if tokens[1] == '1':
+            elif tokens[1] == b'1':
                 init = AIG.INIT_ONE
             else:
                 init = AIG.INIT_NONDET
